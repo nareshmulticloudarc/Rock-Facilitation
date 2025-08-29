@@ -1,0 +1,10 @@
+langchain
+# PDF extraction libs
+pypdf
+pdfplumber
+# Chunking / helper
+langchain-text-splitters>=0.2.0
+# for token based chunking
+tiktoken
+openai
+requests

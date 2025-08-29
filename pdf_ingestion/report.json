@@ -1,0 +1,63 @@
+{
+  "file_name": "sample.pdf",
+  "num_pages": 26,
+  "summary": {
+    "text": "The document outlines the role of a Subject Matter Expert (SME) in knowledge management, emphasizing their critical function in ensuring the accuracy, relevance, and accessibility of knowledge assets within an organization. Key responsibilities include validating content, capturing tacit knowledge, collaborating with knowledge management teams, and facilitating continuous improvement. SMEs also play a vital role in training and mentoring, analyzing user feedback, and making recommendations for enhancing knowledge systems.\n\nThe backstory highlights the qualifications of an SME, such as experience in knowledge management and strong analytical skills, and their involvement in developing frameworks, managing knowledge tools, and aligning KM initiatives with business goals. The SME's tasks include preparing interview questionnaires, assessing knowledge profiles, and establishing feedback loops to measure the impact of knowledge replication.\n\nThe document features an executive summary of Hugues Bourgogne's career at Shell, detailing his extensive experience and contributions to safety, environment, and asset management. It emphasizes the importance of retaining critical knowledge as he prepares to leave the company, with insights on lessons learned, opportunities for improvement, and future challenges. The overall aim is to transform captured knowledge into actionable items that enhance decision-making, foster innovation, and align with strategic goals.",
+    "word_count": 194
+  },
+  "research": {
+    "Here are five concise web search queries based on the provided summary text:": [
+      {
+        "query": "Here are five concise web search queries based on the provided summary text:",
+        "url": "https://www.advancedwebranking.com/blog/ai-overview-study",
+        "title": "AI Overview Study for 8,000 Keywords in Google Search",
+        "snippet": "In this study, we examine the frequency, placement, and impact of AI Overviews in Google Search. We explore how these summaries affect visibility and traffic."
+      },
+      {
+        "query": "Here are five concise web search queries based on the provided summary text:",
+        "url": "https://learn.g2.com/types-of-search-queries",
+        "title": "10 Common Search Queries to Target Your Audience Better",
+        "snippet": "10 types of search queries to target. Navigational; Google Ads (text); Carousel; Informational; People Also Ask (PAA); Image Carousel; Reviews ..."
+      }
+    ],
+    "\"best practices for Subject Matter Experts in knowledge management\"": [],
+    "\"tacit knowledge capture techniques for organizations\"": [],
+    "\"impact of training and mentoring by SMEs on knowledge management success\"": [],
+    "\"technological innovations in knowledge management systems\"": []
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "message": "Severity: info → supported\n\nExplanation: The claim about creating five concise web search queries is supported by the citations provided. The first citation discusses the impact of AI Overviews in Google Search, which relates to how search queries can be structured and their effects on visibility and traffic. The second citation lists different types of search queries, which directly aligns with the idea of formulating concise web search queries. Therefore, the claim is well-supported by the information in the citations.",
+      "related_claim": "Here are five concise web search queries based on the provided summary text:",
+      "supporting_citations": [
+        "https://www.advancedwebranking.com/blog/ai-overview-study",
+        "https://learn.g2.com/types-of-search-queries"
+      ]
+    },
+    {
+      "severity": "error",
+      "message": "Severity: error\n\nExplanation: The claim regarding \"best practices for Subject Matter Experts in knowledge management\" is not supported by any citations. Without any evidence or references to validate the claim, it cannot be classified as supported or uncertain. Therefore, it is considered contradicted or lacking supporting evidence.",
+      "related_claim": "\"best practices for Subject Matter Experts in knowledge management\"",
+      "supporting_citations": []
+    },
+    {
+      "severity": "error",
+      "message": "Severity: error\n\nExplanation: There are no citations provided to support the claim regarding \"tacit knowledge capture techniques for organizations.\" Without any references or evidence, the claim cannot be verified, leading to a classification of error.",
+      "related_claim": "\"tacit knowledge capture techniques for organizations\"",
+      "supporting_citations": []
+    },
+    {
+      "severity": "error",
+      "message": "Severity: error\n\nExplanation: There are no citations provided to support the claim regarding the impact of training and mentoring by SMEs on knowledge management success. Without any evidence or references, the claim cannot be verified and is therefore considered unsupported.",
+      "related_claim": "\"impact of training and mentoring by SMEs on knowledge management success\"",
+      "supporting_citations": []
+    },
+    {
+      "severity": "error",
+      "message": "error → contradicted or no supporting evidence\n\nExplanation: The claim regarding \"technological innovations in knowledge management systems\" is not supported by any citations, as none were provided. Without evidence or references to validate the claim, it cannot be considered accurate or substantiated.",
+      "related_claim": "\"technological innovations in knowledge management systems\"",
+      "supporting_citations": []
+    }
+  ]
+}
